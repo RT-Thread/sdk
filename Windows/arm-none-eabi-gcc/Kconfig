@@ -20,11 +20,59 @@ if PKG_USING_ARM_NONE_EABI_GCC
         config PKG_USING_ARM_NONE_EABI_GCC_V103
             bool "v10.3"
 
+        config PKG_USING_ARM_NONE_EABI_GCC_V133REL1
+            bool "v13.3.rel1"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_V142REL1
+            bool "v14.2.rel1"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_X86_64_V142REL1
+            bool "v14.2.rel1 on x86_64 host"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_V143REL1
+            bool "v14.3.rel1"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_X86_64_V143REL1
+            bool "v14.3.rel1 on x86_64 host"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_V152REL1
+            bool "v15.2.rel1"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_X86_64_V152REL1
+            bool "v15.2.rel1 on x86_64 host"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_V153REL1
+            bool "v15.3.rel1"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_X86_64_V153REL1
+            bool "v15.3.rel1 on x86_64 host"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_V153REL2
+            bool "v15.3.rel2"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_X86_64_V153REL2
+            bool "v15.3.rel2 on x86_64 host"
+
+        config PKG_USING_ARM_NONE_EABI_GCC_X86_64_V162REL1
+            bool "v16.2.rel1 on x86_64 host"
+
     endchoice
 
     config PKG_ARM_NONE_EABI_GCC_VER
        string
        default "v13.2.rel1" if PKG_USING_ARM_NONE_EABI_GCC_V132REL1
        default "v10.3"      if PKG_USING_ARM_NONE_EABI_GCC_V103
+       default "v13.3.rel1"        if PKG_USING_ARM_NONE_EABI_GCC_V133REL1
+       default "v14.2.rel1"        if PKG_USING_ARM_NONE_EABI_GCC_V142REL1
+       default "v14.2.rel1_x86_64" if PKG_USING_ARM_NONE_EABI_GCC_X86_64_V142REL1
+       default "v14.3.rel1"        if PKG_USING_ARM_NONE_EABI_GCC_V143REL1
+       default "v14.3.rel1_x86_64" if PKG_USING_ARM_NONE_EABI_GCC_X86_64_V143REL1
+       default "v15.2.rel1"        if PKG_USING_ARM_NONE_EABI_GCC_V152REL1
+       default "v15.2.rel1_x86_64" if PKG_USING_ARM_NONE_EABI_GCC_X86_64_V152REL1
+       default "v15.3.rel1"        if PKG_USING_ARM_NONE_EABI_GCC_V153REL1
+       default "v15.3.rel1_x86_64" if PKG_USING_ARM_NONE_EABI_GCC_X86_64_V153REL1
+       default "v15.3.rel2"        if PKG_USING_ARM_NONE_EABI_GCC_V153REL2
+       default "v15.3.rel2_x86_64" if PKG_USING_ARM_NONE_EABI_GCC_X86_64_V153REL2
+       default "v16.2.rel1_x86_64" if PKG_USING_ARM_NONE_EABI_GCC_X86_64_V162REL1
 
 endif
