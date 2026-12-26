@@ -22,6 +22,51 @@
             "version": "v12.3.0-2-xpack",
             "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v12.3.0-2/xpack-riscv-none-elf-gcc-12.3.0-2-win32-x64.zip",
             "filename": "xpack-riscv-none-elf-gcc-12.3.0-2-win32-x64.zip"
+        },
+        {
+            "version": "v12.4.0-2-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v12.4.0-2/xpack-riscv-none-elf-gcc-12.4.0-2-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-12.4.0-2-win32-x64.zip"
+        },
+        {
+            "version": "v12.5.0-1-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v12.5.0-1/xpack-riscv-none-elf-gcc-12.5.0-1-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-12.5.0-1-win32-x64.zip"
+        },
+        {
+            "version": "v13.2.0-2-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v13.2.0-2/xpack-riscv-none-elf-gcc-13.2.0-2-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-13.2.0-2-win32-x64.zip"
+        },
+        {
+            "version": "v13.3.0-2-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v13.3.0-2/xpack-riscv-none-elf-gcc-13.3.0-2-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-13.3.0-2-win32-x64.zip"
+        },
+        {
+            "version": "v13.4.0-1-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v13.4.0-1/xpack-riscv-none-elf-gcc-13.4.0-1-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-13.4.0-1-win32-x64.zip"
+        },
+        {
+            "version": "v14.1.0-1-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v14.1.0-1/xpack-riscv-none-elf-gcc-14.1.0-1-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-14.1.0-1-win32-x64.zip"
+        },
+        {
+            "version": "v14.2.0-3-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v14.2.0-3/xpack-riscv-none-elf-gcc-14.2.0-3-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-14.2.0-3-win32-x64.zip"
+        },
+        {
+            "version": "v14.3.0-1-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v14.3.0-1/xpack-riscv-none-elf-gcc-14.3.0-1-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-14.3.0-1-win32-x64.zip"
+        },
+        {
+            "version": "v15.2.0-1-xpack",
+            "URL": "https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v15.2.0-1/xpack-riscv-none-elf-gcc-15.2.0-1-win32-x64.zip",
+            "filename": "xpack-riscv-none-elf-gcc-15.2.0-1-win32-x64.zip"
         }
     ]
 }

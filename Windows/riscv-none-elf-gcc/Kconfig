@@ -11,16 +11,80 @@ if PKG_USING_RISCV_NONE_ELF_GCC
 
     choice
         prompt "Version"
+        default PKG_USING_RISCV_NONE_ELF_GCC_V1230REL2_XPACK
         help
             Select the package version
 
         config PKG_USING_RISCV_NONE_ELF_GCC_V1230REL2_XPACK
             bool "v12.3.0-2-xpack"
 
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1240REL2_XPACK
+            bool "v12.4.0-2-xpack"
+
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1250REL1_XPACK
+            bool "v12.5.0-1-xpack"
+
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1320REL2_XPACK
+            bool "v13.2.0-2-xpack"
+
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1330REL2_XPACK
+            bool "v13.3.0-2-xpack"
+
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1340REL1_XPACK
+            bool "v13.4.0-1-xpack"
+
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1410REL1_XPACK
+            bool "v14.1.0-1-xpack"
+
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1420REL3_XPACK
+            bool "v14.2.0-3-xpack"
+
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1430REL1_XPACK
+            bool "v14.3.0-1-xpack"
+
+        config PKG_USING_RISCV_NONE_ELF_GCC_V1520REL1_XPACK
+            bool "v15.2.0-1-xpack"
+
     endchoice
 
     config PKG_RISCV_NONE_ELF_GCC_VER
        string
        default "v12.3.0-2-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1230REL2_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v12.4.0-2-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1240REL2_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v12.5.0-1-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1250REL1_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v13.2.0-2-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1320REL2_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v13.3.0-2-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1330REL2_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v13.4.0-1-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1340REL1_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v14.1.0-1-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1410REL1_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v14.2.0-3-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1420REL3_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v14.3.0-1-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1430REL1_XPACK
+
+    config PKG_RISCV_NONE_ELF_GCC_VER
+       string
+       default "v15.2.0-1-xpack" if PKG_USING_RISCV_NONE_ELF_GCC_V1520REL1_XPACK
 
 endif
